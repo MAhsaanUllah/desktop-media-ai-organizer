@@ -1,5 +1,10 @@
 # Smart Desktop Media Organizer
 
+[![GitHub Repo](https://img.shields.io/badge/repo-desktop--media--ai--organizer-blue?style=flat-square)](https://github.com/MAhsaanUllah/desktop-media-ai-organizer)
+[![License](https://img.shields.io/badge/license-Educational-lightgrey?style=flat-square)](LICENSE)
+[![Python](https://img.shields.io/badge/python-3.11-blue?style=flat-square)](https://www.python.org/downloads/release/python-3110/)
+[![Streamlit](https://img.shields.io/badge/streamlit-1.32.2-brightgreen?style=flat-square)](https://streamlit.io/)
+
 > An AI-powered solution for automatically organizing your desktop media files (images, screenshots, memes, documents, etc.) using deep learning.
 
 ---
