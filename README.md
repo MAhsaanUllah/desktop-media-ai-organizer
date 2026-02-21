@@ -11,7 +11,7 @@
 
 ## App Preview
 
-Below is a preview of the Streamlit web application interface:
+Below is the latest preview of the Streamlit web application interface:
 
 ![App Preview](app_preview.png)
 
