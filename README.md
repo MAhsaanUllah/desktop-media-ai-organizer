@@ -160,4 +160,4 @@ python train_model.py
 
 This project is for educational purposes.
 
-> **Note:** The `dataset/` folder is necessary to upload for proper operation of the project. Ensure your dataset is included when sharing or deploying this repository.
+
